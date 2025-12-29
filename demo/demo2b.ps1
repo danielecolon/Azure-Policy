@@ -1,0 +1,2 @@
+$policyAssignmentName = az policy assignment list --query "[?description=='Environment Tag Required'].{name:name}" -o tsv
+az policy state list -o table --query "[?policyAssignmentName=='$policyAssignmentName'].{policyAssignmentName:policyAssignmentName,resourceGroup:resourceGroup,complianceState:complianceState}"

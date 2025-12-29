@@ -1,0 +1,1 @@
+az policy assignment list --query "[?name!='SecurityCenterBuiltIn'].{name:name,description:description}" -o table

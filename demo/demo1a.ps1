@@ -1,0 +1,1 @@
+az group create --name rg-demo1 --location southcentralus
